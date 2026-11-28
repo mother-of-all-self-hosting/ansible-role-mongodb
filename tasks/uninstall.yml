@@ -69,6 +69,7 @@
               {{ mongodb_container_network }}
           register: mongodb_network_deletion_result
           changed_when: mongodb_container_network in mongodb_network_deletion_result.stdout
+          failed_when: mongodb_network_deletion_result.rc != 0 and 'not found' not in mongodb_network_deletion_result.stderr
 
 - name: Check existence of MongoDB local data path
   ansible.builtin.stat:
