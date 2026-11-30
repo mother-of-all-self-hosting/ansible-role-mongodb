@@ -19,6 +19,8 @@ mongodb_bin_path: "{{ mongodb_base_path }}/bin"
 # renovate: datasource=docker depName=mongo versioning=semver
 mongodb_version: 9.0.8
 
+mongodb_architecture: amd64
+
 # The feature compatibility versions (FCV) that each MongoDB release (major.minor) can start on.
 #
 # MongoDB refuses to start on data whose FCV is not in this list for its release.
