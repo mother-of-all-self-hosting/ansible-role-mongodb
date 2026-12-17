@@ -28,20 +28,6 @@ platforms:
     cgroupns_mode: host
     privileged: true
     pre_build_image: true
-scenario:
-  test_sequence:
-    - dependency
-    - cleanup
-    - destroy
-    - syntax
-    - create
-    - prepare
-    - converge
-    - idempotence
-    - side_effect
-    - verify
-    - cleanup
-    - destroy
 provisioner:
   name: ansible
   config_options:
